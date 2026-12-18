@@ -36,7 +36,7 @@ Segment 2 accounts for **22.9% of items and 32.4% of expected returns**. This co
 
 ## How to test the decision
 
-1. Hold out a random 10% of eligible items. Track cancellations, size returns and contribution per eligible item weekly. Pause expansion if projected returns exceed **28.18%** or incremental contribution turns negative.
+1. Randomly assign 10% of eligible customers to a holdout group (customer-level assignment). Track cancellations, size returns and contribution per eligible item weekly. Pause expansion if projected returns exceed **28.18%** or incremental contribution turns negative.
 2. Review mature returns after January 31. The reminder cleared the ceiling in 976 of 1,000 trials. Fixed customer mix and fitted probabilities leave forecast risk outside the simulation.
 3. Randomize January offers within segment. Expand only when incremental contribution covers discounts or freight. Have merchandising wash-test the four products flagged by the team's review analysis.
 
@@ -60,5 +60,7 @@ python -m analysis.render
 ```
 
 The scripts read cached Excel outputs. They do not fit the models or generate new random draws. Original course data and analytical processes are unavailable here.
+
+**Public release and privacy.** The team report is a sanitized public copy: account identifiers, internal server paths, and row-level customer, order and document identifiers are masked in selected screenshots. Analytical results, methods, and team attribution are unchanged. The original unredacted file was previously published; replacing it does not erase Git history. See the [release checklist](PUBLIC_RELEASE_CHECKLIST.md).
 
 **Academic and AI disclosure.** This NYU team project used Codex for coding, analysis support and drafting, and Claude for review, as documented in the report appendix. AI assisted with portfolio writing, graphics and automated checks. Model development, text analysis and simulation were separate team workstreams.
