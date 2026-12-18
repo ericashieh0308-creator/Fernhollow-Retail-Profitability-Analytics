@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="255.6pt" viewBox="0 0 720 255.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 255.6 
+L 720 255.6 
+L 720 0 
+L 0 0 
+z
+" style="fill: #fbfaf5"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 187.2 83.07 
+L 584.571341 83.07 
+L 584.571341 69.012 
+L 187.2 69.012 
+z
+" style="fill: #122b42; stroke: #122b42; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 187.2 103.0068 
+L 513.431458 103.0068 
+L 513.431458 88.9488 
+L 187.2 88.9488 
+z
+" style="fill: #14756f; stroke: #14756f; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 187.2 132.912 
+L 411.798528 132.912 
+L 411.798528 118.854 
+L 187.2 118.854 
+z
+" style="fill: #122b42; stroke: #122b42; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 187.2 152.8488 
+L 406.271733 152.8488 
+L 406.271733 138.7908 
+L 187.2 138.7908 
+z
+" style="fill: #14756f; stroke: #14756f; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 187.2 182.754 
+L 371.630131 182.754 
+L 371.630131 168.696 
+L 187.2 168.696 
+z
+" style="fill: #122b42; stroke: #122b42; stroke-linejoin: miter"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 187.2 202.6908 
+L 448.296809 202.6908 
+L 448.296809 188.6328 
+L 187.2 188.6328 
+z
+" style="fill: #14756f; stroke: #14756f; stroke-linejoin: miter"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="28.8" y="38.34" transform="rotate(-0 28.8 38.34)">Share of scored items and expected returns</text>
+  </g>
+  <g id="text_2">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334451" x="28.8" y="92.016" transform="rotate(-0 28.8 92.016)">0   Lower risk</text>
+  </g>
+  <g id="text_3">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="595.371341" y="83.07" transform="rotate(-0 595.371341 83.07)">49.3%</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14756f" x="524.231458" y="103.0068" transform="rotate(-0 524.231458 103.0068)">40.5%</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334451" x="28.8" y="141.858" transform="rotate(-0 28.8 141.858)">1   Loyal</text>
+  </g>
+  <g id="text_6">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="422.598528" y="132.912" transform="rotate(-0 422.598528 132.912)">27.9%</text>
+  </g>
+  <g id="text_7">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14756f" x="417.071733" y="152.8488" transform="rotate(-0 417.071733 152.8488)">27.2%</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334451" x="28.8" y="191.7" transform="rotate(-0 28.8 191.7)">2   High return</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="382.430131" y="182.754" transform="rotate(-0 382.430131 182.754)">22.9%</text>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14756f" x="459.096809" y="202.6908" transform="rotate(-0 459.096809 202.6908)">32.4%</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="482.4" y="63.9" transform="rotate(-0 482.4 63.9)">Items</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14756f" x="540" y="63.9" transform="rotate(-0 540 63.9)">Expected returns</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334451" x="28.8" y="242.82" transform="rotate(-0 28.8 242.82)">Holiday_Simulation.xlsx  /  Group checks  /  Expected returns weighted by item count</text>
+  </g>
+ </g>
+</svg>
