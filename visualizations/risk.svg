@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="255.6pt" viewBox="0 0 720 255.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 255.6 
+L 720 255.6 
+L 720 0 
+L 0 0 
+z
+" style="fill: #fbfaf5"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 187.2 74.8908 
+L 399.037228 74.8908 
+L 399.037228 98.9172 
+L 187.2 98.9172 
+z
+" clip-path="url(#p626c9afc65)" style="fill: #122b42"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 187.2 126.0108 
+L 438.882157 126.0108 
+L 438.882157 150.0372 
+L 187.2 150.0372 
+z
+" clip-path="url(#p626c9afc65)" style="fill: #122b42"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 187.2 177.1308 
+L 552.494118 177.1308 
+L 552.494118 201.1572 
+L 187.2 201.1572 
+z
+" clip-path="url(#p626c9afc65)" style="fill: #14756f"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 187.2 214.704 
+L 187.2 61.344 
+" clip-path="url(#p626c9afc65)" style="fill: none; stroke: #a0aeb4; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #334451" x="169.812" y="90.491187" transform="rotate(-0 169.812 90.491187)">0   Lower risk</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="411.822522" y="90.491187" transform="rotate(-0 411.822522 90.491187)">23.54%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #334451" x="169.812" y="141.611187" transform="rotate(-0 169.812 141.611187)">1   Loyal</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="451.667452" y="141.611187" transform="rotate(-0 451.667452 141.611187)">27.97%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #334451" x="169.812" y="192.731188" transform="rotate(-0 169.812 192.731188)">2   High return</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #14756f" x="565.279412" y="192.731188" transform="rotate(-0 565.279412 192.731188)">40.60%</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 19px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122b42" x="28.8" y="38.34" transform="rotate(-0 28.8 38.34)">Expected item return rate</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #334451" x="28.8" y="242.82" transform="rotate(-0 28.8 242.82)">Holiday_Simulation.xlsx  /  Group checks, rows 13–15</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p626c9afc65">
+   <rect x="187.2" y="61.344" width="496.8" height="153.36"/>
+  </clipPath>
+ </defs>
+</svg>
